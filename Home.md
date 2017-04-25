@@ -1,6 +1,6 @@
 - https://github.com/rla/blog-core
 - https://github.com/ahmadassaf/blog-core
 
-* Deployment
+### Deployment
 - [HTTPS in ASP.NET Core from Scratch](http://www.blinkingcaret.com/2017/03/01/https-asp-net-core/)
 
