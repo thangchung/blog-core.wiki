@@ -1,6 +1,8 @@
 - Access Control module
 
-`cd <your path>\src\Modules\AccessControlContext\BlogCore.AccessControl.Migrator`
+```
+cd <your path>\src\Modules\AccessControlContext\BlogCore.AccessControl.Migrator
+```
 
 ```
 dotnet ef migrations add InitialIdentityServerPersistedGrantDbMigration -c PersistedGrantDbContext -o Migrations/PersistedGrantDb
@@ -20,7 +22,9 @@ dotnet run
 
 - Blog module
 
-`cd <your path>\src\Modules\BlogContext\BlogCore.Blog.Migrator`
+```
+cd <your path>\src\Modules\BlogContext\BlogCore.Blog.Migrator
+```
 
 ```
 dotnet ef migrations add InitDatabase -c BlogDbContext
