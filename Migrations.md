@@ -33,3 +33,17 @@ dotnet ef migrations add InitDatabase -c BlogDbContext
 ```
 dotnet run
 ```
+
+- Post module
+
+```
+cd <your path>\src\Modules\PostContext\BlogCore.Post.Migrator
+```
+
+```
+dotnet ef migrations add InitDatabase -c PostDbContext
+```
+
+```
+dotnet run
+```
