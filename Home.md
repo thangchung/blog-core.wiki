@@ -1,6 +1,42 @@
 - https://buttercms.com/docs/api-client/dotnet
 - https://github.com/rla/blog-core
 - https://github.com/ahmadassaf/blog-core
+- [C# port of Netflix Rx video example](https://gist.github.com/rbirkby/78d6c952aec44ff6e43e)
+
+```csharp
+        public IObservable<dynamic> GetVideoGridForDisplay(int userId)
+        {
+            return GetListOfLists(userId).SelectMany(list =>
+            {
+                return list.Videos()
+                    .Take(10)
+                    .SelectMany(video =>
+                    {
+                        var m = video.Metadata().Select(md => new { title = md["title"], length = md["duration"] });
+                        var b = video.Bookmark(userId).Select(bookmark => bookmark);
+                        var r = video.Rating(userId).Select(rating => new
+                        {
+                            actual = rating.ActualStarRating(),
+                            average = rating.AverageStarRating(),
+                            predicted = rating.PredictedStarRating()
+                        });
+
+                        return Observable.Zip(m, b, r, (metadata, bookmark, rating) =>
+                        {
+                            return new
+                            {
+                                id = video.VideoId,
+                                metadata.title,
+                                metadata.length,
+                                bookmark,
+                                rating
+                            };
+                        });
+                    });
+            });
+        }
+```
+
 - List of functions for Repository at [here](https://www.codeproject.com/Articles/1179403/Developing-back-ends-with-Enterlib-NET-and-WebAPI) 
 
 ```csharp
