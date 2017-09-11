@@ -79,3 +79,5 @@ public IObservable<dynamic> GetVideoGridForDisplay(int userId)
 ### Deployment
 - [HTTPS in ASP.NET Core from Scratch](http://www.blinkingcaret.com/2017/03/01/https-asp-net-core/)
 
+### Testing
+- [locust](http://locust.io/) - An open source load testing tool, and we have the advanced example at https://github.com/microservices-demo/load-test
