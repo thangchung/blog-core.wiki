@@ -72,6 +72,15 @@ public IObservable<dynamic> GetVideoGridForDisplay(int userId)
     }
 ```
 
+- Add version for the Assembly
+
+```csharp
+// reference at https://github.com/GaProgMan/dwCheckApi/blob/master/dwCheckApi/Controllers/VersionController.cs
+Assembly.GetEntryAssembly()
+.GetCustomAttribute<AssemblyInformationalVersionAttribute>()
+.InformationalVersion;
+```
+
 ### Sample requirements
 - [Frontend Specs, Backend specs and project overview](https://github.com/gothinkster/realworld/tree/master/spec)
 - [Swagger API spec](https://github.com/gothinkster/realworld/tree/master/api)
