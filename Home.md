@@ -37,6 +37,30 @@ public IObservable<dynamic> GetVideoGridForDisplay(int userId)
 }
 ```
 
+```csharp
+// https://dzone.com/articles/5-things-to-know-about-reactive-programming
+manager.getCampaignById(id)
+  .flatMap(campaign ->
+    manager.getCartsForCampaign(campaign)
+      .flatMap(list -> {
+        Single<List<Product>> products = manager.getProducts(campaign);
+        Single<List<UserCommand>> carts = manager.getCarts(campaign);
+        return products.zipWith(carts, 
+            (p, c) -> new CampaignModel(campaign, p, c));
+      })
+     .flatMap(model -> template
+        .rxRender(rc, "templates/fruits/campaign.thl.html")
+        .map(Buffer::toString))
+    )
+    .subscribe(
+      content -> rc.response().end(content),
+     err -> {
+      log.error("Unable to render campaign view", err);
+      getAllCampaigns(rc);
+    }
+);
+```
+
 - List of functions for Repository at [here](https://www.codeproject.com/Articles/1179403/Developing-back-ends-with-Enterlib-NET-and-WebAPI) 
 
 ```csharp
