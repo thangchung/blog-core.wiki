@@ -1,8 +1,8 @@
-- **Access Control module**
+```
+cd <your path>\src\Migrations\BlogCore.Migrator
+```
 
-```
-cd <your path>\src\Modules\AccessControlContext\BlogCore.AccessControl.Migrator
-```
+- **Access Control module**
 
 ```
 dotnet ef migrations add InitialIdentityServerPersistedGrantDbMigration -c PersistedGrantDbContext -o Migrations/PersistedGrantDb
@@ -13,37 +13,24 @@ dotnet ef migrations add InitialIdentityServerConfigurationDbMigration -c Config
 ```
 
 ```
-dotnet ef migrations add InitDatabase -c IdentityServerDbContext -o Migrations/IdentityDb
-```
-
-```
-dotnet run
+dotnet ef migrations add InitIdentityContext -c IdentityServerDbContext -o Migrations/IdentityDb
 ```
 
 - **Blog module**
 
 ```
-cd <your path>\src\Modules\BlogContext\BlogCore.Blog.Migrator
-```
-
-```
-dotnet ef migrations add InitDatabase -c BlogDbContext
-```
-
-```
-dotnet run
+dotnet ef migrations add InitBlogContext -c BlogDbContext -o Migrations/BlogContextDb
 ```
 
 - **Post module**
 
 ```
-cd <your path>\src\Modules\PostContext\BlogCore.Post.Migrator
+dotnet ef migrations add InitPostContext -c PostDbContext -o Migrations/PostContextDb
 ```
-
-```
-dotnet ef migrations add InitDatabase -c PostDbContext
-```
+Finally, we need to run the command
 
 ```
 dotnet run
 ```
+
+That's it. 
