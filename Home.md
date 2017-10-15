@@ -1,6 +1,12 @@
+### Sample projects
+
 - https://buttercms.com/docs/api-client/dotnet
 - https://github.com/rla/blog-core
 - https://github.com/ahmadassaf/blog-core
+
+### Reactive snippet
+
+- [Customise the ActionResult for returning IObservable](https://github.com/blooksa/RxWebApp)
 - [C# port of Netflix Rx video example](https://gist.github.com/rbirkby/78d6c952aec44ff6e43e)
 
 ```csharp
