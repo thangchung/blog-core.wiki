@@ -120,3 +120,7 @@ Assembly.GetEntryAssembly()
 
 ### Testing
 - [locust](http://locust.io/) - An open source load testing tool, and we have the advanced example at https://github.com/microservices-demo/load-test
+
+### Clean Architecture overview
+
+![](http://i.imgur.com/WkBAATy.png)
