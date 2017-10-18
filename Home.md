@@ -123,4 +123,6 @@ Assembly.GetEntryAssembly()
 
 ### Clean Architecture overview
 
+- [Better Software Design with Clean Architecture](https://fullstackmark.com/post/11/better-software-design-with-clean-architecture)
+
 ![](http://i.imgur.com/WkBAATy.png)
