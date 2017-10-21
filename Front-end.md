@@ -4,4 +4,4 @@
 
 - List out all versions of specific package
 
-`npm info <package name> versions`
+`yarn info <package name> versions`
