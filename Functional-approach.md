@@ -1,3 +1,5 @@
+### Map (Select) & FlatMap (SelectMany)
+
 ```csharp
 
 public class PhoneNumber
@@ -28,3 +30,7 @@ var directory = people
 ```
 
 Reference at https://stackoverflow.com/questions/958949/difference-between-select-and-selectmany
+
+### Push vs Pull model
+
+![](https://www.codeproject.com/KB/cs/646361/WhatHowWhere.jpg)
