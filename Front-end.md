@@ -60,7 +60,7 @@ export default connect(
 - Import `import { push } from "react-router-redux";` on the top of duck-type file
 - Then in any epic, we can do like
 
-`typescript
+```typescript
 (action$: ActionsObservable<AddBlogAction>): Observable<Action> => {
     return action$
       .ofType("ADD_BLOG")
