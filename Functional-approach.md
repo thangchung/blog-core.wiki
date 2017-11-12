@@ -47,3 +47,7 @@ Reference at https://stackoverflow.com/questions/958949/difference-between-selec
 ![](https://cdn-images-1.medium.com/max/1000/1*atJu-haBIebV1dQImnnb_g.png)
 
 Check out [https://medium.com/front-end-hacking/creating-an-observable-with-angular-part-ii-the-4-different-types-3d8fd2835850](https://medium.com/front-end-hacking/creating-an-observable-with-angular-part-ii-the-4-different-types-3d8fd2835850).
+
+### Use-cases to use Reactive Extension methods
+
+Check out at https://github.com/kaushikgopal/RxJava-Android-Samples#14-pagination-with-rx-using-subjects
