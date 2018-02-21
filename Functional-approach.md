@@ -58,6 +58,8 @@ Check out [https://medium.com/front-end-hacking/creating-an-observable-with-angu
 #### Arity
 Arity is the number of arguments that a function takes. We say that the arity of f(x: Int) is 1, or that is a unary function, or that is a function with one argument. Therefore, the arity of a function can be expressed with a number or the spring term. Unary, binary, ternary, etc... Are words that come from Latin, but mathematicians usually use Greek instead of Latin, so, usually, they interchange those words for the same ones coming from Greek. We can say as well that the arity of a function is monadic, dyadic, or triadic.
 
+Reference to [Functional Programming: Functions](https://dzone.com/articles/functional-programming-functions)
+
 ### flatMap vs compose
 The difference is that compose() is a higher level abstraction: it operates on the entire stream, not individually emitted items. In more specific terms:
 
