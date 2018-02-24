@@ -1,3 +1,7 @@
+### Free monads
+The presentation can be found at [Purely Functional I/O
+in Scala](http://blog.higher-order.com/assets/scalaio.pdf).
+
 ### Map (Select) & FlatMap (SelectMany)
 
 ```csharp
