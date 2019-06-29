@@ -1,6 +1,6 @@
 At the moment, we can only work a round as below
 
-```shell
+```bash
 $ dotnet watch -p src/BlogCore.Hosts.Web.Server/BlogCore.Hosts.Web.Server.csproj run
 ```
 
