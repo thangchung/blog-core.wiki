@@ -1,3 +1,6 @@
+### Brainstorm
+New name for AdminLTE on Blazor should be `BladminLTE`
+
 ### Sample projects
 
 - https://buttercms.com/docs/api-client/dotnet
