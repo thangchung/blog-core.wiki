@@ -1,0 +1,1 @@
+Remote call with fragment at https://github.com/thangchung/blog-core/commit/dc003345a9284b75e16c53a83a6cf34aa94d8a9e
